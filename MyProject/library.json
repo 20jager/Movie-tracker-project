@@ -1,0 +1,802 @@
+[
+  {
+    "id": 101,
+    "title": "Inception",
+    "score": 95,
+    "premium": 1,
+    "genre": "Sci-Fi",
+    "duration": "2:28"
+  },
+  {
+    "id": 102,
+    "title": "The Dark Knight",
+    "score": 98,
+    "premium": 1,
+    "genre": "Action",
+    "duration": "2:32"
+  },
+  {
+    "id": 103,
+    "title": "Pulp Fiction",
+    "score": 94,
+    "premium": 0,
+    "genre": "Crime",
+    "duration": "2:34"
+  },
+  {
+    "id": 104,
+    "title": "Schindler's List",
+    "score": 97,
+    "premium": 1,
+    "genre": "Biography",
+    "duration": "3:15"
+  },
+  {
+    "id": 105,
+    "title": "The Matrix",
+    "score": 90,
+    "premium": 0,
+    "genre": "Action",
+    "duration": "2:16"
+  },
+  {
+    "id": 106,
+    "title": "Goodfellas",
+    "score": 92,
+    "premium": 1,
+    "genre": "Crime",
+    "duration": "2:25"
+  },
+  {
+    "id": 107,
+    "title": "The Silence of the Lambs",
+    "score": 89,
+    "premium": 0,
+    "genre": "Thriller",
+    "duration": "1:58"
+  },
+  {
+    "id": 108,
+    "title": "Seven Samurai",
+    "score": 96,
+    "premium": 1,
+    "genre": "Action",
+    "duration": "3:27"
+  },
+  {
+    "id": 109,
+    "title": "City of God",
+    "score": 88,
+    "premium": 0,
+    "genre": "Crime",
+    "duration": "2:10"
+  },
+  {
+    "id": 110,
+    "title": "The Godfather",
+    "score": 99,
+    "premium": 1,
+    "genre": "Crime",
+    "duration": "2:55"
+  },
+  {
+    "id": 111,
+    "title": "Spirited Away",
+    "score": 91,
+    "premium": 1,
+    "genre": "Animation",
+    "duration": "2:05"
+  },
+  {
+    "id": 112,
+    "title": "The Green Mile",
+    "score": 93,
+    "premium": 0,
+    "genre": "Drama",
+    "duration": "3:09"
+  },
+  {
+    "id": 113,
+    "title": "Parasite",
+    "score": 95,
+    "premium": 1,
+    "genre": "Thriller",
+    "duration": "2:12"
+  },
+  {
+    "id": 114,
+    "title": "Interstellar",
+    "score": 98,
+    "premium": 1,
+    "genre": "Sci-Fi",
+    "duration": "2:49"
+  },
+  {
+    "id": 115,
+    "title": "Whiplash",
+    "score": 87,
+    "premium": 0,
+    "genre": "Music",
+    "duration": "1:46"
+  },
+  {
+    "id": 116,
+    "title": "The Prestige",
+    "score": 90,
+    "premium": 1,
+    "genre": "Drama",
+    "duration": "2:10"
+  },
+  {
+    "id": 117,
+    "title": "Memento",
+    "score": 86,
+    "premium": 0,
+    "genre": "Mystery",
+    "duration": "1:53"
+  },
+  {
+    "id": 118,
+    "title": "Oldboy",
+    "score": 85,
+    "premium": 0,
+    "genre": "Action",
+    "duration": "2:00"
+  },
+  {
+    "id": 119,
+    "title": "Alien",
+    "score": 92,
+    "premium": 1,
+    "genre": "Horror",
+    "duration": "1:57"
+  },
+  {
+    "id": 120,
+    "title": "Joker",
+    "score": 89,
+    "premium": 1,
+    "genre": "Crime",
+    "duration": "2:02"
+  },
+  {
+    "id": 121,
+    "title": "The Departed",
+    "score": 91,
+    "premium": 0,
+    "genre": "Crime",
+    "duration": "2:31"
+  },
+  {
+    "id": 122,
+    "title": "Rear Window",
+    "score": 93,
+    "premium": 1,
+    "genre": "Mystery",
+    "duration": "1:52"
+  },
+  {
+    "id": 123,
+    "title": "Gladiator",
+    "score": 88,
+    "premium": 0,
+    "genre": "Action",
+    "duration": "2:35"
+  },
+  {
+    "id": 124,
+    "title": "Hamilton",
+    "score": 84,
+    "premium": 1,
+    "genre": "Musical",
+    "duration": "2:40"
+  },
+  {
+    "id": 125,
+    "title": "The Lion King",
+    "score": 94,
+    "premium": 0,
+    "genre": "Animation",
+    "duration": "1:28"
+  },
+  {
+    "id": 126,
+    "title": "The Shining",
+    "score": 91,
+    "premium": 1,
+    "genre": "Horror",
+    "duration": "2:26"
+  },
+  {
+    "id": 127,
+    "title": "Apocalypse Now",
+    "score": 90,
+    "premium": 0,
+    "genre": "War",
+    "duration": "2:27"
+  },
+  {
+    "id": 128,
+    "title": "Fight Club",
+    "score": 95,
+    "premium": 1,
+    "genre": "Drama",
+    "duration": "2:19"
+  },
+  {
+    "id": 129,
+    "title": "WALL-E",
+    "score": 87,
+    "premium": 0,
+    "genre": "Animation",
+    "duration": "1:38"
+  },
+  {
+    "id": 130,
+    "title": "Blade Runner 2049",
+    "score": 86,
+    "premium": 1,
+    "genre": "Sci-Fi",
+    "duration": "2:44"
+  },
+  {
+    "id": 131,
+    "title": "The Great Dictator",
+    "score": 93,
+    "premium": 0,
+    "genre": "Comedy",
+    "duration": "2:05"
+  },
+  {
+    "id": 132,
+    "title": "Amadeus",
+    "score": 88,
+    "premium": 1,
+    "genre": "Biography",
+    "duration": "2:40"
+  },
+  {
+    "id": 133,
+    "title": "Django Unchained",
+    "score": 92,
+    "premium": 0,
+    "genre": "Western",
+    "duration": "2:45"
+  },
+  {
+    "id": 134,
+    "title": "Coco",
+    "score": 91,
+    "premium": 1,
+    "genre": "Animation",
+    "duration": "1:45"
+  },
+  {
+    "id": 135,
+    "title": "Princess Mononoke",
+    "score": 94,
+    "premium": 1,
+    "genre": "Animation",
+    "duration": "2:14"
+  },
+  {
+    "id": 136,
+    "title": "Your Name",
+    "score": 89,
+    "premium": 0,
+    "genre": "Animation",
+    "duration": "1:46"
+  },
+  {
+    "id": 137,
+    "title": "The Thing",
+    "score": 85,
+    "premium": 1,
+    "genre": "Sci-Fi",
+    "duration": "1:49"
+  },
+  {
+    "id": 138,
+    "title": "Toy Story",
+    "score": 90,
+    "premium": 0,
+    "genre": "Animation",
+    "duration": "1:21"
+  },
+  {
+    "id": 139,
+    "title": "Up",
+    "score": 88,
+    "premium": 1,
+    "genre": "Animation",
+    "duration": "1:36"
+  },
+  {
+    "id": 140,
+    "title": "Logan",
+    "score": 87,
+    "premium": 0,
+    "genre": "Action",
+    "duration": "2:17"
+  },
+  {
+    "id": 141,
+    "title": "Heat",
+    "score": 86,
+    "premium": 1,
+    "genre": "Crime",
+    "duration": "2:50"
+  },
+  {
+    "id": 142,
+    "title": "Arrival",
+    "score": 84,
+    "premium": 0,
+    "genre": "Sci-Fi",
+    "duration": "1:56"
+  },
+  {
+    "id": 143,
+    "title": "Die Hard",
+    "score": 90,
+    "premium": 1,
+    "genre": "Action",
+    "duration": "2:12"
+  },
+  {
+    "id": 144,
+    "title": "Unforgiven",
+    "score": 89,
+    "premium": 0,
+    "genre": "Western",
+    "duration": "2:10"
+  },
+  {
+    "id": 145,
+    "title": "Room",
+    "score": 83,
+    "premium": 1,
+    "genre": "Drama",
+    "duration": "1:58"
+  },
+  {
+    "id": 146,
+    "title": "Gone Girl",
+    "score": 82,
+    "premium": 0,
+    "genre": "Thriller",
+    "duration": "2:29"
+  },
+  {
+    "id": 147,
+    "title": "Gran Torino",
+    "score": 85,
+    "premium": 1,
+    "genre": "Drama",
+    "duration": "1:56"
+  },
+  {
+    "id": 148,
+    "title": "Blade Runner",
+    "score": 91,
+    "premium": 0,
+    "genre": "Sci-Fi",
+    "duration": "1:57"
+  },
+  {
+    "id": 149,
+    "title": "The Truman Show",
+    "score": 88,
+    "premium": 1,
+    "genre": "Comedy",
+    "duration": "1:43"
+  },
+  {
+    "id": 150,
+    "title": "Jurassic Park",
+    "score": 92,
+    "premium": 0,
+    "genre": "Adventure",
+    "duration": "2:07"
+  },
+  {
+    "id": 151,
+    "title": "The Sixth Sense",
+    "score": 87,
+    "premium": 1,
+    "genre": "Drama",
+    "duration": "1:47"
+  },
+  {
+    "id": 152,
+    "title": "Finding Nemo",
+    "score": 89,
+    "premium": 0,
+    "genre": "Animation",
+    "duration": "1:40"
+  },
+  {
+    "id": 153,
+    "title": "Platoon",
+    "score": 86,
+    "premium": 1,
+    "genre": "War",
+    "duration": "2:00"
+  },
+  {
+    "id": 154,
+    "title": "Shutter Island",
+    "score": 84,
+    "premium": 0,
+    "genre": "Thriller",
+    "duration": "2:18"
+  },
+  {
+    "id": 155,
+    "title": "No Country for Old Men",
+    "score": 93,
+    "premium": 1,
+    "genre": "Crime",
+    "duration": "2:02"
+  },
+  {
+    "id": 156,
+    "title": "The Big Lebowski",
+    "score": 85,
+    "premium": 0,
+    "genre": "Comedy",
+    "duration": "1:57"
+  },
+  {
+    "id": 157,
+    "title": "A Clockwork Orange",
+    "score": 91,
+    "premium": 1,
+    "genre": "Crime",
+    "duration": "2:16"
+  },
+  {
+    "id": 158,
+    "title": "Stand by Me",
+    "score": 83,
+    "premium": 0,
+    "genre": "Adventure",
+    "duration": "1:29"
+  },
+  {
+    "id": 159,
+    "title": "The Terminator",
+    "score": 89,
+    "premium": 1,
+    "genre": "Sci-Fi",
+    "duration": "1:47"
+  },
+  {
+    "id": 160,
+    "title": "Rocky",
+    "score": 90,
+    "premium": 0,
+    "genre": "Drama",
+    "duration": "2:00"
+  },
+  {
+    "id": 161,
+    "title": "V for Vendetta",
+    "score": 82,
+    "premium": 1,
+    "genre": "Action",
+    "duration": "2:12"
+  },
+  {
+    "id": 162,
+    "title": "The Grand Budapest Hotel",
+    "score": 88,
+    "premium": 0,
+    "genre": "Comedy",
+    "duration": "1:39"
+  },
+  {
+    "id": 163,
+    "title": "The Help",
+    "score": 84,
+    "premium": 1,
+    "genre": "Drama",
+    "duration": "2:26"
+  },
+  {
+    "id": 164,
+    "title": "Prisoners",
+    "score": 81,
+    "premium": 0,
+    "genre": "Crime",
+    "duration": "2:33"
+  },
+  {
+    "id": 165,
+    "title": "Ford v Ferrari",
+    "score": 87,
+    "premium": 1,
+    "genre": "Action",
+    "duration": "2:32"
+  },
+  {
+    "id": 166,
+    "title": "How to Train Your Dragon",
+    "score": 89,
+    "premium": 0,
+    "genre": "Animation",
+    "duration": "1:38"
+  },
+  {
+    "id": 167,
+    "title": "Jaws",
+    "score": 92,
+    "premium": 1,
+    "genre": "Adventure",
+    "duration": "2:04"
+  },
+  {
+    "id": 168,
+    "title": "Metropolis",
+    "score": 94,
+    "premium": 0,
+    "genre": "Sci-Fi",
+    "duration": "2:33"
+  },
+  {
+    "id": 169,
+    "title": "The Martian",
+    "score": 85,
+    "premium": 1,
+    "genre": "Sci-Fi",
+    "duration": "2:24"
+  },
+  {
+    "id": 170,
+    "title": "Everything Everywhere All At Once",
+    "score": 91,
+    "premium": 0,
+    "genre": "Sci-Fi",
+    "duration": "2:19"
+  },
+  {
+    "id": 171,
+    "title": "Dune: Part Two",
+    "score": 96,
+    "premium": 1,
+    "genre": "Sci-Fi",
+    "duration": "2:46"
+  },
+  {
+    "id": 172,
+    "title": "Spider-Man: Across the Spider-Verse",
+    "score": 93,
+    "premium": 0,
+    "genre": "Animation",
+    "duration": "2:20"
+  },
+  {
+    "id": 173,
+    "title": "Oppenheimer",
+    "score": 94,
+    "premium": 1,
+    "genre": "Biography",
+    "duration": "3:00"
+  },
+  {
+    "id": 174,
+    "title": "Top Gun: Maverick",
+    "score": 88,
+    "premium": 0,
+    "genre": "Action",
+    "duration": "2:10"
+  },
+  {
+    "id": 175,
+    "title": "The Banshees of Inisherin",
+    "score": 82,
+    "premium": 1,
+    "genre": "Comedy",
+    "duration": "1:54"
+  },
+  {
+    "id": 176,
+    "title": "12 Years a Slave",
+    "score": 90,
+    "premium": 0,
+    "genre": "Biography",
+    "duration": "2:14"
+  },
+  {
+    "id": 177,
+    "title": "Inside Out",
+    "score": 89,
+    "premium": 1,
+    "genre": "Animation",
+    "duration": "1:35"
+  },
+  {
+    "id": 178,
+    "title": "La La Land",
+    "score": 86,
+    "premium": 0,
+    "genre": "Comedy",
+    "duration": "2:08"
+  },
+  {
+    "id": 179,
+    "title": "Spotlight",
+    "score": 85,
+    "premium": 1,
+    "genre": "Biography",
+    "duration": "2:08"
+  },
+  {
+    "id": 180,
+    "title": "Manchester by the Sea",
+    "score": 83,
+    "premium": 0,
+    "genre": "Drama",
+    "duration": "2:17"
+  },
+  {
+    "id": 181,
+    "title": "Braveheart",
+    "score": 87,
+    "premium": 1,
+    "genre": "Biography",
+    "duration": "2:58"
+  },
+  {
+    "id": 182,
+    "title": "The Wolf of Wall Street",
+    "score": 91,
+    "premium": 0,
+    "genre": "Biography",
+    "duration": "3:00"
+  },
+  {
+    "id": 183,
+    "title": "Her",
+    "score": 84,
+    "premium": 1,
+    "genre": "Drama",
+    "duration": "2:06"
+  },
+  {
+    "id": 184,
+    "title": "The Social Network",
+    "score": 88,
+    "premium": 0,
+    "genre": "Biography",
+    "duration": "2:00"
+  },
+  {
+    "id": 185,
+    "title": "Inglourious Basterds",
+    "score": 92,
+    "premium": 1,
+    "genre": "War",
+    "duration": "2:33"
+  },
+  {
+    "id": 186,
+    "title": "Kill Bill: Vol. 1",
+    "score": 89,
+    "premium": 0,
+    "genre": "Action",
+    "duration": "1:51"
+  },
+  {
+    "id": 187,
+    "title": "The Incredibles",
+    "score": 88,
+    "premium": 1,
+    "genre": "Animation",
+    "duration": "1:55"
+  },
+  {
+    "id": 188,
+    "title": "The Usual Suspects",
+    "score": 91,
+    "premium": 0,
+    "genre": "Crime",
+    "duration": "1:46"
+  },
+  {
+    "id": 189,
+    "title": "Snatch",
+    "score": 87,
+    "premium": 1,
+    "genre": "Crime",
+    "duration": "1:44"
+  },
+  {
+    "id": 190,
+    "title": "Trainspotting",
+    "score": 86,
+    "premium": 0,
+    "genre": "Drama",
+    "duration": "1:34"
+  },
+  {
+    "id": 191,
+    "title": "Ratatouille",
+    "score": 89,
+    "premium": 1,
+    "genre": "Animation",
+    "duration": "1:51"
+  },
+  {
+    "id": 192,
+    "title": "Requiem for a Dream",
+    "score": 85,
+    "premium": 0,
+    "genre": "Drama",
+    "duration": "1:42"
+  },
+  {
+    "id": 193,
+    "title": "American Beauty",
+    "score": 88,
+    "premium": 1,
+    "genre": "Drama",
+    "duration": "2:02"
+  },
+  {
+    "id": 194,
+    "title": "The Truman Show",
+    "score": 88,
+    "premium": 0,
+    "genre": "Drama",
+    "duration": "1:43"
+  },
+  {
+    "id": 195,
+    "title": "Fargo",
+    "score": 90,
+    "premium": 1,
+    "genre": "Crime",
+    "duration": "1:38"
+  },
+  {
+    "id": 196,
+    "title": "Jurassic Park",
+    "score": 92,
+    "premium": 0,
+    "genre": "Adventure",
+    "duration": "2:07"
+  },
+  {
+    "id": 197,
+    "title": "The Lion King",
+    "score": 94,
+    "premium": 1,
+    "genre": "Animation",
+    "duration": "1:28"
+  },
+  {
+    "id": 198,
+    "title": "Saving Private Ryan",
+    "score": 97,
+    "premium": 0,
+    "genre": "War",
+    "duration": "2:49"
+  },
+  {
+    "id": 199,
+    "title": "Forrest Gump",
+    "score": 96,
+    "premium": 1,
+    "genre": "Drama",
+    "duration": "2:22"
+  },
+  {
+    "id": 200,
+    "title": "The Shawshank Redemption",
+    "score": 99,
+    "premium": 0,
+    "genre": "Drama",
+    "duration": "2:22"
+  }
+]
